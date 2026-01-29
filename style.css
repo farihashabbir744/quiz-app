@@ -1,0 +1,38 @@
+body{
+    background-color: rgb(181, 128, 230);
+    font-family: 'poppins', sans-serif;
+}
+
+h1{
+    text-align: center;
+    font-family: "caveat", cursive;
+}
+
+#btn{
+    color: #b8c6db;
+    background-color: black;
+    border-radius: 10px;
+    font-size: 20px;
+    margin-left: 20px;
+}
+
+#btn:hover{
+    color: rgb(159, 107, 219);
+}
+
+.quiz {
+    display: none;
+}
+input, button {
+    width: 100px;
+}
+#btn2 {
+    color: #b8c6db;
+    background-color: black;
+    border-radius: 10px;
+    font-size: 20px;
+    margin-left: 20px;
+}
+#btn2:hover{
+     color: rgb(159, 107, 219);
+}

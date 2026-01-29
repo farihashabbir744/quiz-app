@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body onload="nextQuestion()">
+    
+                <h1>Quiz App</h1>
+                <h2 id="timer" style="text-align: center;">2:00</h2>
+            </div>
+            <div class="form" id="formSection">
+       <input type="text" onclick="input" placeholder="Enter your Name" required>
+       <br>
+       <br>
+       <input type="text" onclick="input2" placeholder="Enter your Father name" required>
+       <br>
+       <br>
+       <input type="text" onclick="input3" placeholder="Enter your Email" required>
+       <br>
+       <br>
+       <button id="btn" disabled onclick="startQuiz()">Submit</button>
+    </div>
+     <div class="quiz" id="quizSection">
+        <p id="ques"></p>
+                <p id="welcomeTest"></p>
+    
+                <input 
+                value="1" onclick="clicked()"type="radio" class="options" name="options" id="">
+                <label id="opt1" for=""></label>
+    
+    <br>
+    <br>
+                <input
+                    value="2" onclick="clicked()" type="radio" class="options" name="options" id="">
+                <label id="opt2" for=""></label>
+    <br>
+    <br>
+                <input
+                    value="3" onclick="clicked()" type="radio" class="options" name="options" id="">
+                <label id="opt3" for=""></label>
+     <br>
+     <br>
+                <button id="btn" disabled onclick="nextQuestion()">Next</button>
+            </div>
+  </div>
+    
+</body>
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</html>
